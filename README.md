@@ -22,7 +22,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thisLocnt/thisLocnt/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/thisLocnt/thisLocnt/output/snake-light.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph.">
+    <img src="https://raw.githubusercontent.com/thisLocnt/thisLocnt/output/snake-light.svg" width="100%" alt="A pixel game of Snake played on my GitHub contribution graph, with bugs, coffee and pizza to eat and a raccoon stealing the food.">
   </picture>
 </p>
 

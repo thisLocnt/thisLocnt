@@ -322,5 +322,6 @@ def banner():
     o.append(atmosphere(W, H, F))
     return wrap(W, H, 4, "Pixel art animal rock band called Merge Conflict: a raccoon on drums, a goofy green lizard singing, a platypus in a green beanie on guitar and a round duck on bass", "".join(o))
 
-os.makedirs(OUT, exist_ok=True)
-s = banner(); open(os.path.join(OUT, "banner.svg"), "w").write(s); print(len(s)//1024, "KB")
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    s = banner(); open(os.path.join(OUT, "banner.svg"), "w").write(s); print(len(s)//1024, "KB")

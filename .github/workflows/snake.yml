@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/snake.yml]
+    paths: [.github/workflows/snake.yml, make_snake.py, make_art.py]
 
 permissions:
   contents: write
@@ -20,13 +20,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Draw the snake
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-dark.svg?color_snake=#6cc04a&color_dots=#1f1824,#5c1628,#a01f38,#ff5a6e,#ffc145
-            dist/snake-light.svg?color_snake=#08050a&color_dots=#ece6ee,#ffb3b3,#ff5a6e,#e0243c,#8f1b30
+          persist-credentials: false
+
+      - name: Play today's game
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 make_snake.py "$GITHUB_REPOSITORY_OWNER" dist
 
       # One fresh commit each time, so the daily images never pile up in history.
       - name: Publish to the output branch
