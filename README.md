@@ -19,6 +19,13 @@
 
 <p align="center">Everything here was a good idea at 2 a.m.</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thisLocnt/thisLocnt/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/thisLocnt/thisLocnt/output/snake-light.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph.">
+  </picture>
+</p>
+
 <p align="center">If I'm not replying, I'm either in the zone or in the pit.</p>
 
 <p align="center">You've reached the end. So will all of us.</p>
